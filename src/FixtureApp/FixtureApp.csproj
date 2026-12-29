@@ -6,7 +6,7 @@
     <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Ouro.UI.Windows" Version="0.20.4" />
-    <PackageReference Include="Ouro.Actions" Version="0.20.4" />
+    <PackageReference Include="Ouro.UI.Windows" Version="0.21.0" />
+    <PackageReference Include="Ouro.Actions" Version="0.21.0" />
   </ItemGroup>
 </Project>
